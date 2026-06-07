@@ -1,2 +1,2 @@
-## Second Update
-This is my second PR for testing.
+## Friend's Update
+   Co-authored this PR with Satyam.
